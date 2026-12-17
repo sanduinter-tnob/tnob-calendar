@@ -6,14 +6,14 @@ X-WR-CALNAME:TNOB Opera & Balet
 TIMEZONE-ID:Europe/Chisinau
 X-WR-TIMEZONE:Europe/Chisinau
 BEGIN:VEVENT
-UID:d94e4613-a5b5-44c1-9963-c08749524bc5
+UID:c813b7fb-43a6-4c92-95bd-e517f76c0a9d
 SEQUENCE:0
-DTSTAMP:20261216T202651
+DTSTAMP:20261217T033512
 DTSTART;TZID=Europe/Chisinau:20260213T163000
 DTEND;TZID=Europe/Chisinau:20260213T201500
 SUMMARY:MACBETH
 LOCATION:Teatrul Național de Operă și Balet\, Chișinău
-DESCRIPTION:Durata: 3 ore\n\nBilete: https://www.tnob.md/ro/repertory/oper
- a/macbeth
+DESCRIPTION:Durata: \n\nBilete: https://www.tnob.md/ro/repertory/opera/mac
+ beth
 END:VEVENT
 END:VCALENDAR
